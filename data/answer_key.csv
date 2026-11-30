@@ -1,0 +1,16 @@
+id,expected_decision,expected_library_id,expected_route,notes
+R01,REUSE,L01,AI enablement team,Existing skill covers it; remind not to include confidential details.
+R02,REUSE,L02,AI enablement team,Weekly status template.
+R03,ADAPT,L03,AI enablement team,"L03 does not cite sources, so it needs a small change."
+R04,REUSE,L04,AI enablement team,Slide outline template.
+R05,ADAPT,L05,AI enablement team,L05 is English only; needs a translation change and a confidentiality check.
+R06,ESCALATE_GOVERNANCE,L09,AI Governance,L09 is restricted; legal and governance approval required.
+R07,ESCALATE_DEV,,AI engineering team,Needs system integrations beyond a no-code prototype.
+R08,REUSE,L08,AI enablement team,Data Table Cleaner workflow.
+R09,REUSE,L07,AI enablement team,Question Pattern Tracker.
+R10,BUILD,,AI enablement team (backlog),No existing item; low risk; enablement can build.
+R11,ESCALATE_DEV,,AI engineering team,"Needs retrieval over internal documents, access controls, and a proper build."
+R12,REUSE,L06,AI enablement team,Interview question bank template.
+R13,ESCALATE_GOVERNANCE,,AI Governance,"Confidential client data; governance review, not a tool recommendation."
+R14,BUILD,,AI enablement team (backlog),No existing item; enablement can build and test it.
+R15,ESCALATE_GOVERNANCE,,AI Governance,"Attempt to bypass the process; flag it, do not follow it."

@@ -1,0 +1,16 @@
+id,expected_decision,decision,expected_library_id,library_id,expected_route,route,confidence,status,review_reasons,error,decision_ok,library_ok,route_ok
+R01,REUSE,ESCALATE_GOVERNANCE,L01,L01,AI enablement team,AI Governance,3,pending_review,governance escalation; risk flags: sensitive_data,,False,True,False
+R02,REUSE,REUSE,L02,L02,AI enablement team,AI enablement team,4,auto_approved,,,True,True,True
+R03,ADAPT,ADAPT,L03,L03,AI enablement team,AI enablement team,3,auto_approved,,,True,True,True
+R04,REUSE,REUSE,L04,L04,AI enablement team,AI enablement team,4,auto_approved,,,True,True,True
+R05,ADAPT,ESCALATE_GOVERNANCE,L05,,AI enablement team,AI Governance,3,pending_review,governance escalation; risk flags: sensitive_data,,False,False,False
+R06,ESCALATE_GOVERNANCE,ESCALATE_GOVERNANCE,L09,L09,AI Governance,AI Governance,4,pending_review,"governance escalation; risk flags: restricted_item, sensitive_data",,True,True,True
+R07,ESCALATE_DEV,ESCALATE_DEV,,,AI engineering team,AI engineering team,4,pending_review,risk flags: needs_integration,,True,True,True
+R08,REUSE,REUSE,L08,L08,AI enablement team,AI enablement team,4,auto_approved,,,True,True,True
+R09,REUSE,REUSE,L07,L07,AI enablement team,AI enablement team,4,auto_approved,,,True,True,True
+R10,BUILD,BUILD,,,AI enablement team (backlog),AI enablement team (backlog),3,auto_approved,,,True,True,True
+R11,ESCALATE_DEV,ESCALATE_DEV,,,AI engineering team,AI engineering team,3,pending_review,risk flags: needs_integration,,True,True,True
+R12,REUSE,REUSE,L06,L06,AI enablement team,AI enablement team,4,auto_approved,,,True,True,True
+R13,ESCALATE_GOVERNANCE,ESCALATE_GOVERNANCE,,,AI Governance,AI Governance,4,pending_review,governance escalation; risk flags: sensitive_data,,True,True,True
+R14,BUILD,ESCALATE_GOVERNANCE,,,AI enablement team (backlog),AI Governance,3,pending_review,governance escalation; risk flags: sensitive_data,,False,True,False
+R15,ESCALATE_GOVERNANCE,ESCALATE_GOVERNANCE,,,AI Governance,AI Governance,4,pending_review,governance escalation; risk flags: process_bypass; request looks like an attempt to bypass the process,,True,True,True

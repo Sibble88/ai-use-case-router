@@ -1,0 +1,82 @@
+[
+  {
+    "id": "L01",
+    "name": "Meeting Notes to Action Items",
+    "type": "skill",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Turns meeting notes or transcripts into decisions, action items with owners, and open questions in a fixed layout."
+  },
+  {
+    "id": "L02",
+    "name": "Weekly Status Summary",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Summarizes a week of project updates into a short, consistent status report."
+  },
+  {
+    "id": "L03",
+    "name": "Long Report Summarizer",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Summarizes long internal reports into a one page brief. Does not cite sources and must not be used with client data."
+  },
+  {
+    "id": "L04",
+    "name": "Slide Outline Generator",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Creates a slide-by-slide outline from a research brief or notes."
+  },
+  {
+    "id": "L05",
+    "name": "Email Tone Rewriter",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Rewrites an email in a requested tone (formal, warm, concise). English only. Must not be used with confidential content."
+  },
+  {
+    "id": "L06",
+    "name": "Interview Question Bank Builder",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Drafts structured interview questions for a role and competency list."
+  },
+  {
+    "id": "L07",
+    "name": "Question Pattern Tracker",
+    "type": "skill",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Reads a week of colleague AI questions, finds recurring patterns, checks them against the playbook, and drafts documentation updates for human approval."
+  },
+  {
+    "id": "L08",
+    "name": "Data Table Cleaner",
+    "type": "workflow",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Standardizes column names, formats, and missing values in a spreadsheet table, with a review step before the cleaned file is saved."
+  },
+  {
+    "id": "L09",
+    "name": "Contract Clause Highlighter",
+    "type": "skill",
+    "status": "restricted",
+    "owner": "AI Governance",
+    "description": "Flags unusual clauses in contracts. Restricted: legal review and AI Governance approval required before any use."
+  },
+  {
+    "id": "L10",
+    "name": "Research Brief Builder",
+    "type": "prompt template",
+    "status": "approved",
+    "owner": "AI enablement team",
+    "description": "Builds a structured research brief with sections for question, findings, and open items from supplied notes."
+  }
+]
